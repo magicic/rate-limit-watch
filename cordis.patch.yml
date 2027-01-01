@@ -1,0 +1,4 @@
+- insert:
+    - id: rate-limit-watch
+      name: dsh-rate-limit-watch
+      config: {}

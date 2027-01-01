@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Rate limit auto-retry flow">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2430"/>
+      <stop offset="1" stop-color="#0f151d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <!-- step 1: quota error -->
+    <rect x="36" y="118" width="150" height="104" rx="12" fill="#3a1d1d" stroke="#c2410c" stroke-width="2"/>
+    <circle cx="70" cy="148" r="15" fill="none" stroke="#f0883e" stroke-width="2.4"/>
+    <path d="M70 139v10" stroke="#f0883e" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="70" cy="157" r="1.6" fill="#f0883e"/>
+    <text x="94" y="153" font-size="15" font-weight="600" fill="#f5f7fa">429</text>
+    <text x="52" y="188" font-size="12.5" fill="#c8d2dc">quota ceiling</text>
+    <text x="52" y="206" font-size="12.5" fill="#8d9aa8">RATE_LIMIT / QUOTA</text>
+
+    <!-- arrow 1 -->
+    <path d="M190 170h44" stroke="#6b7a8a" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M228 164l8 6-8 6" fill="none" stroke="#6b7a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- step 2: watch armed -->
+    <rect x="240" y="118" width="150" height="104" rx="12" fill="#1d2c3a" stroke="#2f6feb" stroke-width="2"/>
+    <circle cx="272" cy="150" r="14" fill="none" stroke="#6ea8fe" stroke-width="2.4"/>
+    <path d="M272 142a8 8 0 1 0 5.7 13.7" fill="none" stroke="#6ea8fe" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M263 143v8h8" fill="none" stroke="#6ea8fe" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="296" y="155" font-size="15" font-weight="600" fill="#f5f7fa">retry</text>
+    <text x="256" y="188" font-size="12.5" fill="#c8d2dc">watch armed</text>
+    <text x="256" y="206" font-size="12.5" fill="#8d9aa8">every 60 min</text>
+
+    <!-- arrow 2 -->
+    <path d="M394 170h44" stroke="#6b7a8a" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M432 164l8 6-8 6" fill="none" stroke="#6b7a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- step 3: resume -->
+    <rect x="444" y="118" width="160" height="104" rx="12" fill="#1c3327" stroke="#1f9d55" stroke-width="2"/>
+    <rect x="462" y="136" width="124" height="26" rx="7" fill="#24384c"/>
+    <text x="474" y="154" font-size="13" fill="#9fd4ff">continue</text>
+    <path d="M462 178h124" stroke="#3f5468" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M462 194h86" stroke="#3f5468" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="460" y="212" font-size="12.5" fill="#8fd6ae">conversation resumes</text>
+
+    <!-- loop arrow back -->
+    <path d="M524 232v22c0 12-10 22-22 22H110c-12 0-22-10-22-22v-14" fill="none" stroke="#4a5763" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <path d="M82 246l6-8 6 8" fill="none" stroke="#4a5763" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="266" y="286" font-size="13" fill="#8d9aa8">repeat until the conversation succeeds, or you stop the watch</text>
+  </g>
+</svg>

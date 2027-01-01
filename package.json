@@ -1,0 +1,60 @@
+{
+  "name": "dsh-rate-limit-watch",
+  "description": "DSH plugin: watches a conversation for quota errors (RATE_LIMIT, QUOTA or ACCOUNT_QUOTA) and re-sends continue on a user-chosen interval until a turn completes.",
+  "version": "1.0.0",
+  "type": "module",
+  "icon": "icon.svg",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "rate-limit",
+    "quota",
+    "auto-retry",
+    "workflow"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/magicic/rate-limit-watch.git"
+  },
+  "homepage": "https://github.com/magicic/rate-limit-watch#readme",
+  "bugs": {
+    "url": "https://github.com/magicic/rate-limit-watch/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "icon.svg",
+    "screenshots.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  }
+}

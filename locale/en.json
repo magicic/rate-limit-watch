@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Rate limit auto-retry",
+    "description": "Keeps a long task running after a token-plan quota rejection. Ask the agent to watch the current conversation, and every time that conversation fails with an exhausted quota (error code RATE_LIMIT, QUOTA or ACCOUNT_QUOTA — HTTP 429 or 429 insufficient_quota, for example), the watchdog writes \"continue\" back into it and re-opens it one interval later — 60 minutes by default. It repeats for as long as the quota stays exhausted and stops on its own once a turn completes. The watch can also be managed straight from the \"...\" menu next to the conversation title: switching it on opens a small dialog for the retry interval (60 minutes by default, editable), and switching it off stops at once. Turning the plugin off cancels every pending retry and the watch itself; the conversations and their history are never changed.",
+    "detail": "docs/DETAIL.md"
+  }
+}
